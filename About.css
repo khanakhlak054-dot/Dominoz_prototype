@@ -1,0 +1,47 @@
+.link{
+    padding-left: 300px;
+    background-color: rgb(3, 154, 255, 0.51);
+}
+.link a{
+    padding: 20px;
+    color: black;
+    text-decoration: none;
+}
+.link a:hover{
+    background-color: rgb(53, 107, 142, 0.51);
+    
+}
+.header{
+    display: flex;
+    flex-direction: row;
+    padding: 3px;
+    background-color: #006491;
+}
+.header img{
+    border-radius: 5px;
+}
+.header h3{
+    text-align: center;
+    color: white;
+    padding-left: 300px;
+
+}
+.footer{
+    text-align: center;
+    background-color: rgb(40, 38, 38, 0.967);
+    color: white;
+    padding: 1px;
+    margin: 8px;
+}
+
+.About{
+    background-color: lightgray;
+    border-radius: 20px;
+    text-align: left;
+    padding: 5px;
+    margin: 4px;
+}
+
+.About h3{
+    color: #E31837;
+} 
